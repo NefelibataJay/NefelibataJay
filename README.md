@@ -18,8 +18,3 @@
 - 📧 e-mail: snoopy_zj@163.com
 
 </div>
-
-<div align="center"> 
-  <img height="140px" src="https://github-readme-stats.vercel.app/api?username=NefelibataJay&hide_title=true&hide_border=true&show_icons=trueline_height=21" />
-  <img height="140px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NefelibataJay&hide_title=true&hide_border=true&layout=compact&langs_count=6" />
-</div>
