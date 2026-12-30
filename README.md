@@ -16,8 +16,6 @@
 
 ## 📫 You can reach me at
 - 📧 e-mail: snoopy_zj@163.com
-- 💬 WeChat: Los5683
-- 🐧 QQ: 1335023688
 
 </div>
 
